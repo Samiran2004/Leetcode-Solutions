@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2574-left-and-right-sum-differences](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/2574-left-and-right-sum-differences) |
+| [3033-modify-the-matrix](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/3033-modify-the-matrix) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/3689-maximum-total-subarray-value-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3838-weighted-word-mapping](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/3838-weighted-word-mapping) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0463-island-perimeter](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/0463-island-perimeter) |
+| [3033-modify-the-matrix](https://github.com/Samiran2004/Leetcode-Solutions/tree/master/3033-modify-the-matrix) |
 ## Two Pointers
 |  |
 | ------- |
